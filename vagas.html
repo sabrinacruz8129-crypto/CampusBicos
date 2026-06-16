@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vagas - Campus Bicos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <h1><a href="index.html">Campus Bicos</a></h1>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="vagas.html">Vagas</a></li>
+            <li><a href="sobre.html">Sobre</a></li>
+            <li><a href="login.html">Login</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Vagas Disponíveis</h2>
+</section>
+
+<section class="vagas">
+    <h2>Qual serviço deseja hoje?</h2>
+
+    <div class="card">
+        <h3>Formatação de TCC</h3>
+        <p>R$ 45,00 por Formatação</p>
+        <button onclick="candidatar('Formatação de TCC')">Candidatar-se</button>
+    </div>
+
+    <div class="card">
+        <h3>Criação de Slides</h3>
+        <p>R$ 30,00 por Slide</p>
+        <button onclick="candidatar('Criação de Slides')">Candidatar-se</button>
+    </div>
+
+    <div class="card">
+        <h3>Edição de Vídeo</h3>
+        <p>R$ 50,00 por Edição</p>
+        <button onclick="candidatar('Edição de Vídeo')">Candidatar-se</button>
+    </div>
+
+    <div class="card">
+        <h3>Revisão de Texto</h3>
+        <p>R$ 25,00 por Revisão</p>
+        <button onclick="candidatar('Revisão de Texto')">Candidatar-se</button>
+    </div>
+
+    <div class="card">
+        <h3>Trabalho nas Normas ABNT</h3>
+        <p>R$ 65,00 por Trabalho</p>
+        <button onclick="candidatar('Trabalho nas Normas ABNT')">Candidatar-se</button>
+    </div>
+
+    <br>
+    <button onclick="sair()">Sair</button>
+</section>
+
+<footer>
+    <p>© 2026 Campus Bicos</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

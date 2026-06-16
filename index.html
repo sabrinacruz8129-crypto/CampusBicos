@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Bicos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <h1><a onclick="irPara('home')" style="cursor: pointer;">Campus Bicos</a></h1>
+        <ul>
+            <li><a onclick="irPara('home')" style="cursor: pointer;">Home</a></li>
+            <li><a onclick="irPara('vagas')" style="cursor: pointer;">Vagas</a></li>
+            <li><a onclick="irPara('sobre')" style="cursor: pointer;">Sobre</a></li>
+            <li><a id="linkLogin" onclick="irPara('login')" style="cursor: pointer;">Login</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- SEÇÃO HOME -->
+<section id="home" class="section active">
+    <div class="hero">
+        <h2>Conectando estudantes a oportunidades</h2>
+        <p>Encontre trabalhos temporários, freelas e estágios perto de você.</p>
+        <button onclick="irPara('vagas')">Encontrar Vagas</button>
+    </div>
+
+    <section class="vagas">
+        <h2>Escolha o Serviço</h2>
+        <div class="card">
+            <h3>Formatação de TCC</h3>
+            <p>R$ 45,00 por Formatação</p>
+            <button onclick="candidatar('Formatação de TCC')">Candidatar-se</button>
+        </div>
+        <div class="card">
+            <h3>Criação de Slides</h3>
+            <p>R$ 30,00 por Slide</p>
+            <button onclick="candidatar('Criação de Slides')">Candidatar-se</button>
+        </div>
+        <div class="card">
+            <h3>Edição de Vídeo</h3>
+            <p>R$ 50,00 por Edição</p>
+            <button onclick="candidatar('Edição de Vídeo')">Candidatar-se</button>
+        </div>
+        <div class="card">
+            <h3>Revisão de Texto</h3>
+            <p>R$ 25,00 por Revisão</p>
+            <button onclick="candidatar('Revisão de Texto')">Candidatar-se</button>
+        </div>
+        <div class="card">
+            <h3>Trabalho nas Normas ABNT</h3>
+            <p>R$ 65,00 por Trabalho</p>
+            <button onclick="candidatar('Trabalho nas Normas ABNT')">Candidatar-se</button>
+        </div>
+    </section>
+
+    <section class="sobre">
+        <h2>Sobre o Projeto</h2>
+        <p>O Campus Bicos conecta estudantes a oportunidades de trabalho e renda extra.</p>
+    </section>
+</section>
+
+<!-- SEÇÃO LOGIN -->
+<section id="login" class="section">
+    <div class="hero">
+        <h2>Login</h2>
+        <input type="text" id="usuario" placeholder="Usuário">
+        <br><br>
+        <input type="password" id="senha" placeholder="Senha">
+        <br><br>
+        <button onclick="login()">Entrar</button>
+        <p>
+            Não possui conta?
+            <a onclick="irPara('cadastro')" style="cursor: pointer; color: white; text-decoration: underline;">Criar Conta</a>
+        </p>
+    </div>
+</section>
+
+<!-- SEÇÃO CADASTRO -->
+<section id="cadastro" class="section">
+    <div class="hero">
+        <h2>Criar Conta</h2>
+        <input type="text" id="novoUsuario" placeholder="Usuário">
+        <br><br>
+        <input type="password" id="novaSenha" placeholder="Senha">
+        <br><br>
+        <button onclick="cadastrar()">Cadastrar</button>
+        <p>
+            Já possui conta?
+            <a onclick="irPara('login')" style="cursor: pointer; color: white; text-decoration: underline;">Fazer Login</a>
+        </p>
+    </div>
+</section>
+
+<!-- SEÇÃO VAGAS (quando logado) -->
+<section id="vagas" class="section">
+    <div class="hero">
+        <h2>Vagas Disponíveis</h2>
+    </div>
+
+    <section class="vagas">
+        <h2>Qual serviço deseja hoje?</h2>
+        <div class="card">
+            <h3>Formatação de TCC</h3>
+            <p>R$ 45,00 por Formatação</p>
+            <button onclick="candidatar('Formatação de TCC')">Candidatar-se</button>
+        </div>
+        <div class="card">
+            <h3>Criação de Slides</h3>
+            <p>R$ 30,00 por Slide</p>
+            <button onclick="candidatar('Criação de Slides')">Candidatar-se</button>
+        </div>
+        <div class="card">
+            <h3>Edição de Vídeo</h3>
+            <p>R$ 50,00 por Edição</p>
+            <button onclick="candidatar('Edição de Vídeo')">Candidatar-se</button>
+        </div>
+        <div class="card">
+            <h3>Revisão de Texto</h3>
+            <p>R$ 25,00 por Revisão</p>
+            <button onclick="candidatar('Revisão de Texto')">Candidatar-se</button>
+        </div>
+        <div class="card">
+            <h3>Trabalho nas Normas ABNT</h3>
+            <p>R$ 65,00 por Trabalho</p>
+            <button onclick="candidatar('Trabalho nas Normas ABNT')">Candidatar-se</button>
+        </div>
+
+        <br>
+        <button onclick="sair()" style="background: red; width: 200px;">Sair</button>
+    </section>
+</section>
+
+<!-- SEÇÃO SOBRE -->
+<section id="sobre" class="section">
+    <div class="hero">
+        <h2>Sobre Nós</h2>
+    </div>
+
+    <section class="sobre">
+        <p>
+            O Campus Bicos é uma plataforma criada para conectar estudantes
+            a oportunidades de trabalho temporário, estágios, serviços
+            freelancers e pequenos bicos. Nosso objetivo é ajudar alunos
+            a conquistarem experiência profissional e uma renda extra de
+            forma prática e acessível.
+        </p>
+        <br>
+        <p>
+            Acreditamos que todo estudante possui talentos e habilidades
+            que podem ser valorizados no mercado de trabalho. Por isso,
+            buscamos facilitar o encontro entre estudantes e pessoas ou
+            empresas que precisam de serviços, promovendo crescimento,
+            autonomia e desenvolvimento profissional.
+        </p>
+    </section>
+</section>
+
+<footer>
+    <p>© 2026 Campus Bicos</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
